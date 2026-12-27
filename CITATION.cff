@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or dataset, please cite the BEDD paper below."
+message: "If you use this code or dataset, please cite the BEDD paper below, along with the original MineRL BASALT benchmark paper listed under references."
 title: "BEDD: The MineRL BASALT Evaluation and Demonstrations Dataset for Training and Benchmarking Agents that Solve Fuzzy Tasks"
 type: software
 repository-code: "https://github.com/minerllabs/basalt-benchmark"
@@ -44,3 +44,37 @@ preferred-citation:
     name: "NeurIPS 2023 Datasets and Benchmarks Track"
   year: 2023
   url: "https://arxiv.org/abs/2312.02405"
+references:
+  - type: conference-paper
+    title: "The MineRL BASALT Competition on Learning from Human Feedback"
+    authors:
+      - given-names: Rohin
+        family-names: Shah
+      - given-names: Cody
+        family-names: Wild
+      - given-names: Steven H.
+        family-names: Wang
+      - given-names: Neel
+        family-names: Alex
+      - given-names: Brandon
+        family-names: Houghton
+      - given-names: William
+        family-names: Guss
+      - given-names: Sharada
+        family-names: Mohanty
+      - given-names: Anssi
+        family-names: Kanervisto
+      - given-names: Stephanie
+        family-names: Milani
+      - given-names: Nicholay
+        family-names: Topin
+      - given-names: Pieter
+        family-names: Abbeel
+      - given-names: Stuart
+        family-names: Russell
+      - given-names: Anca
+        family-names: Dragan
+    conference:
+      name: "NeurIPS 2021 Competition Track"
+    year: 2021
+    url: "https://arxiv.org/abs/2107.01969"
