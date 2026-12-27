@@ -108,6 +108,28 @@ bash ./scripts/rollout_bc.sh $basalt_output_directory
 
 The whole process takes roughly 2-3 days on a 16-core, 64GB RAM, Nvidia Tesla T4 system.
 
+## Citation
+
+If you use this code or the datasets, please cite the BEDD paper and the original MineRL BASALT benchmark paper:
+
+```bibtex
+@inproceedings{milani2023bedd,
+  title     = {{BEDD}: The {MineRL} {BASALT} Evaluation and Demonstrations Dataset for Training and Benchmarking Agents that Solve Fuzzy Tasks},
+  author    = {Milani, Stephanie and Kanervisto, Anssi and Ramanauskas, Karolis and Schulhoff, Sander and Houghton, Brandon and Shah, Rohin},
+  booktitle = {NeurIPS 2023 Datasets and Benchmarks Track},
+  year      = {2023},
+  url       = {https://arxiv.org/abs/2312.02405}
+}
+
+@inproceedings{shah2021minerl,
+  title     = {The {MineRL} {BASALT} Competition on Learning from Human Feedback},
+  author    = {Shah, Rohin and Wild, Cody and Wang, Steven H. and Alex, Neel and Houghton, Brandon and Guss, William and Mohanty, Sharada and Kanervisto, Anssi and Milani, Stephanie and Topin, Nicholay and Abbeel, Pieter and Russell, Stuart and Dragan, Anca},
+  booktitle = {NeurIPS 2021 Competition Track},
+  year      = {2021},
+  url       = {https://arxiv.org/abs/2107.01969}
+}
+```
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
